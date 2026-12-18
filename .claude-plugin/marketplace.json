@@ -1,0 +1,6 @@
+{
+  "name": "voice-control",
+  "description": "Hands-free Mac control for Claude Code.",
+  "owner": { "name": "manojreddy-dev" },
+  "plugins": [{ "name": "voice-control", "source": "./", "description": "Hands-free Mac control with safety rules." }]
+}

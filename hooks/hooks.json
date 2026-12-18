@@ -1,0 +1,19 @@
+{
+  "description": "Asks before risky computer-use actions and blocks excluded apps.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__computer-use__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "osascript",
+            "args": ["-l", "JavaScript", "${CLAUDE_PLUGIN_ROOT}/hooks/guard.js"],
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "voice-control",
+  "version": "1.0.0",
+  "description": "Hands-free Mac control through Claude Code: spoken commands, computer use, safety rules and a guard hook.",
+  "author": { "name": "manojreddy-dev" },
+  "repository": "https://github.com/manojreddy-dev/voice-control",
+  "license": "MIT"
+}
